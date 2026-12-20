@@ -1,0 +1,1063 @@
+{
+  "papers": [
+    {
+      "id": "paper-omni-customizer",
+      "title": "Omni-Customizer: End-to-End MultiModal Customization for Joint Audio-Video Generation",
+      "authors_html": "Yuheng Chen, Qingdong He, <strong>Teng Hu</strong>, Yuji Wang, Yabiao Wang, Lizhuang Ma, <a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>",
+      "venue": "ICLR 2027",
+      "year": "2027",
+      "url": "https://arxiv.org/abs/2605.17488",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2605.17488"
+        }
+      ],
+      "summary": "",
+      "category": "generation",
+      "thumbnail": "assets/home/omni-customizer.webp",
+      "metadata_source": "https://arxiv.org/abs/2605.17488",
+      "venue_source": "User correction in conversation",
+      "status": "published"
+    },
+    {
+      "id": "paper-coworld",
+      "title": "CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments",
+      "authors_html": "<strong>Teng Hu</strong>, Songhang Shen, Mingchun Lu, Yuheng Chen, Jiachang Zhang, Yi Lu, <a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>, Lizhuang Ma, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Dacheng Tao",
+      "venue": "arXiv",
+      "year": "2026",
+      "status": "preprint",
+      "arxiv_id": "2612.11927",
+      "url": "https://arxiv.org/abs/2612.11927",
+      "links": [
+        {
+          "label": "Project",
+          "url": "projects/CoWorld/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.11927"
+        }
+      ],
+      "summary": "",
+      "category": "world",
+      "thumbnail": "assets/home/coworld.webp",
+      "metadata_source": "https://arxiv.org/abs/2612.11927",
+      "submitted": "2026-12-07"
+    },
+    {
+      "id": "paper-cinedance",
+      "title": "CineDance: Towards Next-Generation Multi-Shot Long-Form Cinematic Audio-Video Generation",
+      "authors_html": "Yuheng Chen*, <strong>Teng Hu*</strong>, Yuji Wang, Qingdong He, Zhucun Xue, Qianyu Zhou, Jason Li, Lizhuang Ma, <a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>, Dacheng Tao",
+      "venue": "IJCV 2026",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2606.09639",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://aliothchen.github.io/projects/CineDance/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2606.09639"
+        }
+      ],
+      "summary": "",
+      "category": "generation",
+      "thumbnail": "assets/home/cinedance.webp",
+      "metadata_source": "https://arxiv.org/abs/2606.09639",
+      "venue_source": "CV supplied by user",
+      "status": "published"
+    },
+    {
+      "title": "Harmony: Harmonizing Audio and Video Generation through Cross-Task Synergy",
+      "authors_html": "<strong>Teng Hu</strong>, Zhentao Yu, Guozhen Zhang, Zihan Su, Zhengguang Zhou, Youliang Zhang, Yuan Zhou, Qinglin Lu, <a href=\"https://yiranran.github.io/\">Ran Yi</a>",
+      "venue": "CVPR 2026",
+      "year": "2026",
+      "links": [
+        {
+          "label": "Project",
+          "url": "projects/Harmony/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2511.21579"
+        }
+      ],
+      "image": "images/harmony.png",
+      "url": "https://arxiv.org/abs/2511.21579",
+      "summary": "",
+      "category": "generation",
+      "id": "paper-1",
+      "thumbnail": "assets/home/paper-1.webp",
+      "venue_source": "CV supplied by user",
+      "status": "published"
+    },
+    {
+      "title": "PoseAnything: Universal Pose-guided Video Generation with Part-aware Temporal Coherence",
+      "authors_html": "<a href=\"https://github.com/Ryan-w2024\">Ruiyan Wang*</a>, <strong>Teng Hu*</strong>, Kaihui Huang, Zihan Su, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Lizhuang Ma",
+      "venue": "CVPR 2026",
+      "year": "2026",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://ryan-w2024.github.io/project/PoseAnything/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2512.13465"
+        }
+      ],
+      "image": "images/poseanything.png",
+      "url": "https://arxiv.org/abs/2512.13465",
+      "summary": "",
+      "category": "generation",
+      "id": "paper-3",
+      "thumbnail": "assets/home/paper-3.webp",
+      "venue_source": "CV supplied by user",
+      "status": "published"
+    },
+    {
+      "id": "paper-cycle-world",
+      "title": "Cycle-World: Mitigating Error Accumulation in Long-term Video World Models via Reverse-Prediction Cycle Consistency",
+      "authors_html": "Zihan Su*, <strong>Teng Hu*</strong>, <a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>, Ruiyan Wang, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Lizhuang Ma, Dacheng Tao",
+      "venue": "ECCV 2026",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2607.11836",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2607.11836"
+        }
+      ],
+      "summary": "",
+      "category": "world",
+      "thumbnail": "assets/home/cycle-world.webp",
+      "metadata_source": "https://arxiv.org/abs/2607.11836",
+      "venue_source": "CV supplied by user",
+      "status": "published"
+    },
+    {
+      "id": "paper-supersvg-plus",
+      "title": "SuperSVG++: Semantic-driven Layer-wise Scalable Vector Graphics Synthesis with Semantic Layer Decomposition",
+      "authors_html": "<strong>Teng Hu</strong>, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Hongrui Huang, Lizhuang Ma, Paul L. Rosin, Yu-Kun Lai",
+      "venue": "IJCV 2026",
+      "year": "2026",
+      "url": "https://rosinpl.github.io/resources/papers/SuperSVG%2B%2B-IJCV-postprint.pdf",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://rosinpl.github.io/resources/papers/SuperSVG%2B%2B-IJCV-postprint.pdf"
+        }
+      ],
+      "summary": "",
+      "category": "graphics",
+      "thumbnail": "assets/home/supersvg-plus.webp",
+      "metadata_source": "https://rosinpl.github.io/resources/papers/SuperSVG%2B%2B-IJCV-postprint.pdf",
+      "venue_source": "CV supplied by user",
+      "status": "published"
+    },
+    {
+      "id": "paper-vicedit",
+      "title": "VicEdit: Learning to Edit Videos from Visual In-Context Examples",
+      "authors_html": "Yuji Wang, <strong>Teng Hu</strong>, Yuheng Chen, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Han Feng, Weijian Cao, Chengjie Wang, Lizhuang Ma, <a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>",
+      "venue": "NeurIPS 2026",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2608.16745",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2608.16745"
+        }
+      ],
+      "summary": "",
+      "category": "generation",
+      "thumbnail": "assets/home/vicedit.webp",
+      "metadata_source": "https://arxiv.org/abs/2608.16745",
+      "venue_source": "CV supplied by user",
+      "status": "published"
+    },
+    {
+      "id": "paper-controlsvg",
+      "title": "ControlSVG: Exploring Controllable SVG Generation with Autoregressive Models",
+      "authors_html": "Qirui Li*, <strong>Teng Hu*</strong>, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Paul L. Rosin, Yu-Kun Lai",
+      "venue": "NeurIPS 2026",
+      "year": "2026",
+      "url": "https://neurips.cc/virtual/2026/poster/151441",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://openreview.net/forum?id=afzeP5GBOh"
+        },
+        {
+          "label": "Proceedings",
+          "url": "https://neurips.cc/virtual/2026/poster/151441"
+        }
+      ],
+      "summary": "",
+      "category": "graphics",
+      "thumbnail": null,
+      "metadata_source": "https://openreview.net/forum?id=afzeP5GBOh",
+      "venue_source": "https://neurips.cc/virtual/2026/poster/151441",
+      "status": "published"
+    },
+    {
+      "title": "UltraGen: High-Resolution Video Generation with Hierarchical Attention",
+      "authors_html": "<strong>Teng Hu</strong>, <a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>, Zihan Su, <a href=\"https://yiranran.github.io/\">Ran Yi</a>",
+      "venue": "AAAI 2026",
+      "year": "2026",
+      "links": [
+        {
+          "label": "Project",
+          "url": "projects/UltraGen/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2510.18775"
+        }
+      ],
+      "image": "images/ultragen.png",
+      "url": "https://arxiv.org/abs/2510.18775",
+      "summary": "",
+      "category": "generation",
+      "id": "paper-4",
+      "thumbnail": "assets/home/paper-4.webp",
+      "status": "published"
+    },
+    {
+      "id": "paper-metaworld",
+      "title": "MetaWorld: Scaling Multi-Agent Video World Model from Single-view Video Data",
+      "authors_html": "<strong>Teng Hu</strong>, Mingchun Lu, Yating Wang, <a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>, Jinkun Hao, Ye Pan, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Lizhuang Ma, Dacheng Tao",
+      "venue": "arXiv",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2606.02753",
+      "links": [
+        {
+          "label": "Project",
+          "url": "projects/MetaWorld/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2606.02753"
+        }
+      ],
+      "summary": "",
+      "category": "world",
+      "thumbnail": "assets/home/metaworld.webp",
+      "metadata_source": "https://arxiv.org/abs/2606.02753",
+      "venue_source": "CV supplied by user",
+      "status": "preprint",
+      "arxiv_id": "2606.02753"
+    },
+    {
+      "id": "paper-page",
+      "title": "PAGE: Parts-Aware Guidance for Co-Speech Gesture Portrait Video Generation",
+      "authors_html": "Yabiao Wang, Jiafu Wu, Yicheng Xu, <strong>Teng Hu</strong>, Shengzhe Zhou, Yanxiao Sun, <a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>, Ying Tai, Yong Liu, Ming-Hsuan Yang",
+      "venue": "TCSVT 2026",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.13301",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://aigc-explorer.github.io/PAGE/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2610.13301"
+        }
+      ],
+      "summary": "",
+      "category": "generation",
+      "thumbnail": "assets/home/page.webp",
+      "metadata_source": "https://arxiv.org/abs/2610.13301",
+      "venue_source": "CV supplied by user",
+      "status": "published"
+    },
+    {
+      "id": "paper-t3-video",
+      "title": "Transform Trained Transformer for Accelerating Native 4K Video Generation",
+      "authors_html": "<a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>, Junwei Zhu, <strong>Teng Hu</strong>, Yabiao Wang, Donghao Luo, Weijian Cao, Zhenye Gan, Xiaobin Hu, Zhucun Xue, Xiangtai Li, Chengjie Wang, Yong Liu",
+      "venue": "ICML 2026",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2512.13492",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://zhangzjn.github.io/projects/T3-Video"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2512.13492"
+        }
+      ],
+      "summary": "",
+      "category": "generation",
+      "thumbnail": "assets/home/t3-video.webp",
+      "metadata_source": "https://arxiv.org/abs/2512.13492",
+      "venue_source": "CV supplied by user",
+      "status": "published"
+    },
+    {
+      "id": "paper-ivebench",
+      "title": "IVEBench: Modern Benchmark Suite for Instruction-Guided Video Editing Assessment",
+      "authors_html": "Yinan Chen, <a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>, <strong>Teng Hu</strong>, Yuxiang Zeng, Zhucun Xue, Qingdong He, Chengjie Wang, Yong Liu, Xiaobin Hu, Shuicheng Yan",
+      "venue": "ICLR 2026",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2510.11647",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://ryanchenyn.github.io/projects/IVEBench"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2510.11647"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/RyanChenYN/IVEBench"
+        }
+      ],
+      "summary": "",
+      "category": "generation",
+      "thumbnail": "assets/home/ivebench.webp",
+      "metadata_source": "https://arxiv.org/abs/2510.11647",
+      "venue_source": "CV supplied by user",
+      "status": "published"
+    },
+    {
+      "id": "paper-uniavgen",
+      "title": "UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions",
+      "authors_html": "Guozhen Zhang, Zixiang Zhou, <strong>Teng Hu</strong>, Ziqiao Peng, Youliang Zhang, Yi Chen, Yuan Zhou, Qinglin Lu, Limin Wang",
+      "venue": "CVPR 2026",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2511.03334",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2511.03334"
+        }
+      ],
+      "summary": "",
+      "category": "generation",
+      "thumbnail": "assets/home/uniavgen.webp",
+      "metadata_source": "https://arxiv.org/abs/2511.03334",
+      "venue_source": "CV supplied by user",
+      "status": "published"
+    },
+    {
+      "id": "paper-goku",
+      "title": "Goku: A Million-Scale Universal Dataset and Benchmark for Instruction-Based Video Editing",
+      "authors_html": "Sen Liang, Cong Wang, Zhentao Yu, Fengbin Guan, Zhengguang Zhou, <strong>Teng Hu</strong>, Youliang Zhang, Yuan Zhou, Xin Li, Qinglin Lu, Zhibo Chen",
+      "venue": "ECCV 2026",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2606.30599",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://flying-sky999.github.io/Goku.github.io/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2606.30599"
+        }
+      ],
+      "summary": "",
+      "category": "generation",
+      "thumbnail": "assets/home/goku.webp",
+      "metadata_source": "https://arxiv.org/abs/2606.30599",
+      "venue_source": "CV supplied by user",
+      "status": "published"
+    },
+    {
+      "id": "paper-interactavatar",
+      "title": "Making Avatars Interact: Towards Text-Driven Human-Object Interaction for Controllable Talking Avatars",
+      "authors_html": "Youliang Zhang, Zhengguang Zhou, Zhentao Yu, Ziyao Huang, <strong>Teng Hu</strong>, Sen Liang, Guozhen Zhang, Ziqiao Peng, Shunkai Li, Yi Chen, Zixiang Zhou, Yuan Zhou, Qinglin Lu, Xiu Li",
+      "venue": "ECCV 2026",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2602.01538",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://interactavatar.github.io"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2602.01538"
+        }
+      ],
+      "summary": "",
+      "category": "generation",
+      "thumbnail": "assets/home/interactavatar.webp",
+      "metadata_source": "https://arxiv.org/abs/2602.01538",
+      "venue_source": "CV supplied by user",
+      "status": "published"
+    },
+    {
+      "id": "paper-evolution-video",
+      "title": "Evolution of Video Generative Foundations",
+      "authors_html": "<strong>Teng Hu</strong>, Jiangning Zhang, Hongrui Huang, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Zihan Su, Jieyu Weng, Zhucun Xue, Lizhuang Ma, Ming-Hsuan Yang, Dacheng Tao",
+      "venue": "arXiv",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2604.06339",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2604.06339"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sjtuplayer/Awesome-Video-Foundations"
+        }
+      ],
+      "summary": "",
+      "category": "generation",
+      "thumbnail": "assets/home/evolution-video.webp",
+      "metadata_source": "https://arxiv.org/abs/2604.06339",
+      "venue_source": "https://arxiv.org/abs/2604.06339",
+      "arxiv_id": "2604.06339",
+      "status": "preprint"
+    },
+    {
+      "title": "HunyuanCustom: A Multimodal-Driven Architecture for Customized Video Generation",
+      "authors_html": "<strong>Teng Hu</strong>, Zhentao Yu, Zhengguang Zhou, Sen Liang, Qin Lin, Yuan Zhou, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Qinglin Lu",
+      "venue": "arXiv",
+      "year": "2025",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://hunyuancustom.github.io/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2505.04512"
+        }
+      ],
+      "image": "images/HunyuanCustom.png",
+      "url": "https://arxiv.org/pdf/2505.04512",
+      "summary": "",
+      "category": "generation",
+      "id": "paper-2",
+      "thumbnail": "assets/home/paper-2.webp",
+      "status": "preprint",
+      "arxiv_id": "2505.04512"
+    },
+    {
+      "title": "PolyVivid: Vivid Multi-Subject Video Generation with Cross-Modal Interaction and Enhancement",
+      "authors_html": "<strong>Teng Hu</strong>, Zhentao Yu, Zhengguang Zhou, Yuan Zhou, Qinglin Lu, <a href=\"https://yiranran.github.io/\">Ran Yi</a>",
+      "venue": "NeurIPS 2025",
+      "year": "2025",
+      "links": [
+        {
+          "label": "Project",
+          "url": "projects/PolyVivid/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2506.07848"
+        }
+      ],
+      "image": "images/Polyvivid.png",
+      "url": "https://arxiv.org/pdf/2506.07848",
+      "summary": "",
+      "category": "generation",
+      "id": "paper-5",
+      "thumbnail": "assets/home/paper-5.webp",
+      "status": "published"
+    },
+    {
+      "title": "EMOv2: Pushing 5M Vision Model Frontier",
+      "authors_html": "<a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>, <strong>Teng Hu</strong>, Haoyang He, Zhucun Xue, Yabiao Wang, Chengjie Wang, Yong Liu, Xiangtai Li, Dacheng Tao",
+      "venue": "TPAMI 2025",
+      "year": "2025",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://github.com/zhangzjn/EMOv2"
+        },
+        {
+          "label": "Paper",
+          "url": "https://ieeexplore.ieee.org/document/11119331"
+        }
+      ],
+      "image": "images/emo2.png",
+      "url": "https://ieeexplore.ieee.org/document/11119331",
+      "summary": "",
+      "category": "vision",
+      "id": "paper-6",
+      "thumbnail": "assets/home/paper-6.webp",
+      "status": "published"
+    },
+    {
+      "title": "Improving Autoregressive Visual Generation with Cluster-Oriented Token Prediction",
+      "authors_html": "<strong>Teng Hu</strong>, <a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Jieyu Weng, <a href=\"https://orcid.org/0000-0002-6592-8411/\">Yabiao Wang</a>, Xianfang Zeng, Zhucun Xue, <a href=\"https://orcid.org/0000-0003-1653-4341/\">Lizhuang Ma</a>",
+      "venue": "CVPR 2025",
+      "year": "2025",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2501.00880"
+        }
+      ],
+      "image": "images/IAR.png",
+      "url": "https://arxiv.org/abs/2501.00880",
+      "summary": "",
+      "category": "generation",
+      "id": "paper-7",
+      "thumbnail": "assets/home/paper-7.webp",
+      "status": "published"
+    },
+    {
+      "title": "SaRA: High-Efficient Diffusion Model Fine-tuning with Progressive Sparse Low-Rank Adaptation",
+      "authors_html": "<strong>Teng Hu</strong>, <a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Hongrui Huang, <a href=\"https://orcid.org/0000-0002-6592-8411/\">Yabiao Wang</a>, <a href=\"https://orcid.org/0000-0003-1653-4341/\">Lizhuang Ma</a>",
+      "venue": "ICLR 2025",
+      "year": "2025",
+      "links": [
+        {
+          "label": "Project",
+          "url": "projects/SaRA/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2409.06633"
+        }
+      ],
+      "image": "images/SARA.png",
+      "url": "https://arxiv.org/abs/2409.06633",
+      "summary": "",
+      "category": "adaptation",
+      "id": "paper-8",
+      "thumbnail": "assets/home/paper-8.webp",
+      "status": "published"
+    },
+    {
+      "id": "paper-ultravideo",
+      "title": "UltraVideo: High-Quality UHD Video Dataset with Comprehensive Captions",
+      "authors_html": "Zhucun Xue, <a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>, <strong>Teng Hu</strong>, Haoyang He, Yinan Chen, Yuxuan Cai, Yabiao Wang, Chengjie Wang, Yong Liu, Xiangtai Li, Dacheng Tao",
+      "venue": "NeurIPS 2025",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2506.13691",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://xzc-zju.github.io/projects/UltraVideo"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2506.13691"
+        }
+      ],
+      "summary": "",
+      "category": "generation",
+      "thumbnail": "assets/home/ultravideo.webp",
+      "metadata_source": "https://arxiv.org/abs/2506.13691",
+      "venue_source": "CV supplied by user",
+      "status": "published"
+    },
+    {
+      "id": "paper-attentionpainter",
+      "title": "AttentionPainter: An Efficient and Adaptive Stroke Predictor for Scene Painting",
+      "authors_html": "Yizhe Tang, Yue Wang, <strong>Teng Hu</strong>, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Xin Tan, Lizhuang Ma, Yu-Kun Lai, Paul L. Rosin",
+      "venue": "TVCG 2025",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2410.16418",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2410.16418"
+        },
+        {
+          "label": "Journal",
+          "url": "https://ieeexplore.ieee.org/document/11193849"
+        }
+      ],
+      "summary": "",
+      "category": "graphics",
+      "thumbnail": "assets/home/attentionpainter.webp",
+      "metadata_source": "https://arxiv.org/abs/2410.16418",
+      "venue_source": "https://orca.cardiff.ac.uk/id/eprint/181506/",
+      "status": "published"
+    },
+    {
+      "id": "paper-dualanodiff",
+      "title": "Dual-Interrelated Diffusion Model for Few-Shot Anomaly Image Generation",
+      "authors_html": "Ying Jin, Jinlong Peng, Qingdong He, <strong>Teng Hu</strong>, Jiafu Wu, Hao Chen, Haoxuan Wang, Wenbing Zhu, Mingmin Chi, Jun Liu, Yabiao Wang",
+      "venue": "CVPR 2025",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2408.13509",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2408.13509"
+        }
+      ],
+      "summary": "",
+      "category": "anomaly",
+      "thumbnail": "assets/home/dualanodiff.webp",
+      "metadata_source": "https://arxiv.org/abs/2408.13509",
+      "venue_source": "CV supplied by user",
+      "status": "published"
+    },
+    {
+      "id": "paper-ata",
+      "title": "ATA: Adaptive Transformation Agent for Text-Guided Subject-Position Variable Background Inpainting",
+      "authors_html": "Yizhe Tang, Zhimin Sun, Yuzhen Du, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Guangben Lu, <strong>Teng Hu</strong>, Luying Li, Lizhuang Ma, Fangyuan Zou",
+      "venue": "CVPR 2025",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2504.01603",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2504.01603"
+        }
+      ],
+      "summary": "",
+      "category": "generation",
+      "thumbnail": "assets/home/ata.webp",
+      "metadata_source": "https://arxiv.org/abs/2504.01603",
+      "venue_source": "CV supplied by user",
+      "status": "published"
+    },
+    {
+      "id": "paper-iar2",
+      "title": "IAR2: Improving Autoregressive Visual Generation with Semantic-Detail Associated Token Prediction",
+      "authors_html": "<a href=\"https://yiranran.github.io/\">Ran Yi*</a>, <strong>Teng Hu*</strong>, Zihan Su, Jiangning Zhang, Lizhuang Ma",
+      "venue": "arXiv",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2510.06928",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2510.06928"
+        }
+      ],
+      "summary": "",
+      "category": "adaptation",
+      "thumbnail": "assets/home/iar2.webp",
+      "metadata_source": "https://arxiv.org/abs/2510.06928",
+      "venue_source": "https://arxiv.org/abs/2510.06928",
+      "arxiv_id": "2510.06928",
+      "status": "preprint"
+    },
+    {
+      "id": "paper-instancev",
+      "title": "InstanceV: Instance-Level Video Generation",
+      "authors_html": "Yuheng Chen*, <strong>Teng Hu*</strong>, Jiangning Zhang, Zhucun Xue, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Lizhuang Ma",
+      "venue": "arXiv",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2511.23146",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2511.23146"
+        }
+      ],
+      "summary": "",
+      "category": "generation",
+      "thumbnail": "assets/home/instancev.webp",
+      "metadata_source": "https://arxiv.org/abs/2511.23146",
+      "venue_source": "https://arxiv.org/abs/2511.23146",
+      "arxiv_id": "2511.23146",
+      "status": "preprint"
+    },
+    {
+      "id": "paper-omniv2v",
+      "title": "OmniV2V: Versatile Video Generation and Editing via Dynamic Content Manipulation",
+      "authors_html": "Sen Liang, Zhentao Yu, Zhengguang Zhou, <strong>Teng Hu</strong>, Hongmei Wang, Yi Chen, Qin Lin, Yuan Zhou, Xin Li, Qinglin Lu, Zhibo Chen",
+      "venue": "arXiv",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2506.01801",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2506.01801"
+        }
+      ],
+      "summary": "",
+      "category": "generation",
+      "thumbnail": "assets/home/omniv2v.webp",
+      "metadata_source": "https://arxiv.org/abs/2506.01801",
+      "venue_source": "https://arxiv.org/abs/2506.01801",
+      "arxiv_id": "2506.01801",
+      "status": "preprint"
+    },
+    {
+      "title": "FEditNet++: Few-Shot Editing of Latent Semantics in GAN Spaces with Correlated Attribute Disentanglement",
+      "authors_html": "<a href=\"https://yiranran.github.io/\">Ran Yi*</a>, <strong>Teng Hu*</strong>, <a href=\"https://thuxmf.github.io/\">Mengfei Xia</a>, Yizhe Tang, <a href=\"https://cg.cs.tsinghua.edu.cn/people/~Yongjin/Yongjin.htm\">Yongjin Liu</a>",
+      "venue": "TPAMI 2024",
+      "year": "2024",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://ieeexplore.ieee.org/document/10607942"
+        }
+      ],
+      "image": "images/TPAMI24.png",
+      "url": "https://ieeexplore.ieee.org/document/10607942",
+      "summary": "",
+      "category": "adaptation",
+      "id": "paper-9",
+      "thumbnail": "assets/home/paper-9.webp",
+      "status": "published"
+    },
+    {
+      "title": "MotionMaster: Training-free Camera Motion Transfer For Video Generation",
+      "authors_html": "<strong>Teng Hu</strong>, <a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Yating Wang, Hongrui Huang, Jieyu Weng, <a href=\"https://orcid.org/0000-0002-6592-8411/\">Yabiao Wang</a>, <a href=\"https://orcid.org/0000-0003-1653-4341/\">Lizhuang Ma</a>",
+      "venue": "ACM MM 2024",
+      "year": "2024",
+      "links": [
+        {
+          "label": "Project",
+          "url": "projects/MotionMaster/"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2404.15789"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2404.15789"
+        }
+      ],
+      "image": "images/motionmaster.png",
+      "url": "https://arxiv.org/pdf/2404.15789",
+      "summary": "We propose MotionMaster, a novel training-free video motion transfer model, which disentangles camera motions and object motions in source videos, and transfers the extracted camera motions to new videos. We introduce a one-shot and few-shot camera motion disentanglement method, and design a camera motion combination method, enabling our model a more controllable and flexible camera control.",
+      "category": "generation",
+      "id": "paper-10",
+      "thumbnail": "assets/home/paper-10.webp",
+      "status": "published"
+    },
+    {
+      "title": "AesStyler: Aesthetic Guided Universal Style Transfer",
+      "authors_html": "<a href=\"https://yiranran.github.io/\">Ran Yi</a>, <a href=\"https://zwandering.github.io/\"> Haokun Zhu </a>, <strong>Teng Hu</strong>, <a href=\"https://scholar.google.com/citations?user=0i-Nzv0AAAAJ&amp;hl=en\">Yu-Kun Lai</a>, <a href=\"https://scholar.google.com/citations?user=V5E7JXsAAAAJ&amp;hl=en\">Paul L. Rosin</a>",
+      "venue": "ACM MM 2024",
+      "year": "2024",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://zwandering.github.io/AUST.github.io/"
+        }
+      ],
+      "image": "images/cvpr.png",
+      "url": "https://zwandering.github.io/AUST.github.io/",
+      "summary": "We propose AesStyler, a novel Aesthetic Guided Universal Style Transfer method, which utilizes pre-trained aesthetic assessment model, a novel Universal Aesthetic Codebook and a novel Universal and Specific Aesthetic-Guided Attention (USAesA) module. Extensive experiments and user-studies have demonstrated that our approach generates aesthetically more harmonious and pleasing results than the state-of-the-art methods.",
+      "category": "graphics",
+      "id": "paper-11",
+      "thumbnail": "assets/home/paper-11.webp",
+      "status": "published"
+    },
+    {
+      "title": "SuperSVG: Superpixel-based Scalable Vector Graphics Synthesis",
+      "authors_html": "<strong>Teng Hu</strong>, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Baihong Qian, <a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>, <a href=\"https://scholar.google.com/citations?user=V5E7JXsAAAAJ&hl=en\">Paul L. Rosin</a>, <a href=\"https://scholar.google.com/citations?user=0i-Nzv0AAAAJ&hl=en\">Yu-Kun Lai</a>",
+      "venue": "CVPR 2024",
+      "year": "2024",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Hu_SuperSVG_Superpixel-based_Scalable_Vector_Graphics_Synthesis_CVPR_2024_paper.pdf"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://web3.arxiv.org/abs/2406.09794"
+        }
+      ],
+      "image": "images/supersvg.png",
+      "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Hu_SuperSVG_Superpixel-based_Scalable_Vector_Graphics_Synthesis_CVPR_2024_paper.pdf",
+      "summary": "We propose SuperSVG, a superpixel-based vectorization model that achieves fast and high-precision image vectorization. we decompose the input image into superpixels to help the model focus on areas with similar colors and textures. Then, we propose a two-stage self-training framework, where a coarse-stage model is employed to reconstruct the main structure and a refinement-stage model is used for enriching the details.",
+      "category": "graphics",
+      "id": "paper-12",
+      "thumbnail": "assets/home/paper-12.webp",
+      "status": "published"
+    },
+    {
+      "title": "SAMVG: A Multi-stage Image Vectorization Model with the Segment-Anything Model",
+      "authors_html": "<a href=\"https://zwandering.github.io/\"> Haokun Zhu </a>, <a href=\"https://tsb0601.github.io/petertongsb/\">Juang Ian Chong</a>, <strong>Teng Hu</strong>, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, <a href=\"https://scholar.google.com/citations?user=0i-Nzv0AAAAJ&hl=en\">Yu-Kun Lai</a>, <a href=\"https://scholar.google.com/citations?user=V5E7JXsAAAAJ&hl=en\">Paul L. Rosin</a>",
+      "venue": "ICASSP 2024",
+      "year": "2024",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2311.05276.pdf"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2311.05276"
+        }
+      ],
+      "image": "images/icassp.png",
+      "url": "https://arxiv.org/abs/2311.05276",
+      "summary": "We propose SAMVG, a multi-stage model to vectorize raster images into SVG (Scalable Vector Graphics). Through a series of extensive experiments, we demonstrate that SAMVG can produce high quality SVGs in any domain while requiring less computation time and complexity compared to previous state-of-the-art methods.",
+      "category": "graphics",
+      "id": "paper-13",
+      "thumbnail": "assets/home/paper-13.webp",
+      "status": "published"
+    },
+    {
+      "title": "AnomalyDiffusion: Few-Shot Anomaly Image Generation with Diffusion Model",
+      "authors_html": "<strong>Teng Hu</strong>, <a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, <a href=\"https://github.com/YuzhenD\">Yuzhen Du</a>, <a href=\"https://scholar.google.com/citations?hl=zh-CN&user=1621dVIAAAAJ\">Xu Chen</a>, <a href=\"https://orcid.org/0000-0001-7910-810X/\">Liang Liu</a>, <a href=\"https://orcid.org/0000-0002-6592-8411/\">Yabiao Wang</a>, <a href=\"https://orcid.org/0000-0003-4216-8090/\">Chengjie Wang</a>",
+      "venue": "AAAI 2024",
+      "year": "2024",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2312.05767.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sjtuplayer/anomalydiffusion"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2312.05767"
+        }
+      ],
+      "image": "images/aaai2024.png",
+      "url": "https://arxiv.org/abs/2312.05767",
+      "summary": "we propose AnomalyDiffusion, a novel diffusion-based few-shot anomaly generation model, which utilizes the strong prior information of latent diffusion model learned from large-scale dataset to enhance the generation authenticity under few-shot training data.",
+      "category": "anomaly",
+      "id": "paper-14",
+      "thumbnail": "assets/home/paper-14.webp",
+      "status": "published"
+    },
+    {
+      "id": "paper-ld-bfr",
+      "title": "LD-BFR: Vector-Quantization-Based Face Restoration Model with Latent Diffusion Enhancement",
+      "authors_html": "Yuzhen Du*, <strong>Teng Hu*</strong>, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, Lizhuang Ma",
+      "venue": "ACM MM 2024",
+      "year": "2024",
+      "url": "https://doi.org/10.1145/3664647.3680853",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1145/3664647.3680853"
+        }
+      ],
+      "summary": "",
+      "category": "generation",
+      "thumbnail": null,
+      "metadata_source": "https://doi.org/10.1145/3664647.3680853",
+      "venue_source": "CV supplied by user",
+      "status": "published"
+    },
+    {
+      "title": "Curve-Stroke-Based Neural Painting and Stylization with Thin Plate Spline Interpolation",
+      "authors_html": "Bohao Tang*, <strong>Teng Hu*</strong>, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, <a href=\"https://github.com/YuzhenD\">Yuzhen Du</a>, <a href=\"https://orcid.org/0000-0003-1653-4341/\">Lizhuang Ma</a>",
+      "venue": "中国科学：信息科学 (SCIENTIA SINICA Informationis)",
+      "year": "2023",
+      "links": [],
+      "image": "images/中国科学.png",
+      "url": "https://www.sciengine.com/SSI/home?slug=abstracts&abbreviated=scp",
+      "summary": "We propose a new curved brushstroke parameter model based on thin-plate spline interpolation. By curving and affine-transforming real brushstroke templates in succession, we can generate more realistic and varied brushstroke images. Furthermore, we propose a hierarchical brushstroke optimization method that decomposes the entire image into multiple brushstrokes, from large to small, effectively improving the model’s painting ability for both the overall structure and local details of the image",
+      "category": "graphics",
+      "id": "paper-15",
+      "thumbnail": "assets/home/paper-15.webp",
+      "status": "published"
+    },
+    {
+      "title": "Stroke-based Neural Painting and Stylization with Dynamically Predicted Painting Region",
+      "authors_html": "<strong>Teng Hu</strong>, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, <a href=\"https://zwandering.github.io/\"> Haokun Zhu </a>, <a href=\"https://orcid.org/0000-0001-7910-810X/\">Liang Liu</a>, <a href=\"https://orcid.org/0009-0003-1887-6406/\">Jinlong Peng</a>, <a href=\"https://orcid.org/0000-0002-6592-8411/\">Yabiao Wang</a>, <a href=\"https://orcid.org/0000-0003-4216-8090/\">Chengjie Wang</a>, <a href=\"https://orcid.org/0000-0003-1653-4341/\">Lizhuang Ma</a>",
+      "venue": "ACM MM 2023",
+      "year": "2023",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://dl.acm.org/doi/pdf/10.1145/3581783.3611766"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sjtuplayer/Compositional_Neural_Painter"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2309.03504"
+        }
+      ],
+      "image": "images/mm.png",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3581783.3611766",
+      "summary": "We propose Compositional Neural Painter, a novel stroke-based rendering framework which dynamically predicts the next painting region based on the current canvas, instead of dividing the image plane uniformly into painting regions. Extensive experiments show our model outperforms the existing models in stroke-based neural painting.",
+      "category": "graphics",
+      "id": "paper-16",
+      "thumbnail": "assets/home/paper-16.webp",
+      "status": "published"
+    },
+    {
+      "title": "Phasic Content Fusing Diffusion Model with Directional Distribution Consistency for Few-Shot Model Adaption",
+      "authors_html": "<strong>Teng Hu</strong>, <a href=\"https://zhangzjn.github.io/\">Jiangning Zhang</a>, <a href=\"https://orcid.org/0000-0001-7910-810X/\">Liang Liu</a>, <a href=\"https://yiranran.github.io/\">Ran Yi</a>, <a href=\"https://github.com/karrykkk\">Siqi Kou</a>, <a href=\"https://zwandering.github.io/\"> Haokun Zhu </a>, <a href=\"https://scholar.google.com/citations?hl=zh-CN&user=1621dVIAAAAJ\">Xu Chen</a>, <a href=\"https://orcid.org/0000-0002-6592-8411/\">Yabiao Wang</a>, <a href=\"https://orcid.org/0000-0003-4216-8090/\">Chengjie Wang</a>, <a href=\"https://orcid.org/0000-0003-1653-4341/\">Lizhuang Ma</a>",
+      "venue": "ICCV 2023",
+      "year": "2023",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Hu_Phasic_Content_Fusing_Diffusion_Model_with_Directional_Distribution_Consistency_for_ICCV_2023_paper.pdf"
+        },
+        {
+          "label": "Supplement",
+          "url": "https://openaccess.thecvf.com/content/ICCV2023/supplemental/Hu_Phasic_Content_Fusing_Diffusion_Model_with_Directional_Distribution_Consistency_for_ICCV_2023_supplemental.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sjtuplayer/few-shot-diffusion"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2309.03729"
+        }
+      ],
+      "image": "images/iccv.png",
+      "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Hu_Phasic_Content_Fusing_Diffusion_Model_with_Directional_Distribution_Consistency_for_ICCV_2023_paper.html",
+      "summary": "We propose a novel phasic content fusing few-shot diffusion model with directional distribution consistency loss, which targets different learning objectives at distinct training stages of the diffusion model. Theoretical analysis, and experiments demonstrate the superiority of our approach in few-shot generative model adaption tasks.",
+      "category": "adaptation",
+      "id": "paper-17",
+      "thumbnail": "assets/home/paper-17.webp",
+      "status": "published"
+    }
+  ],
+  "news": [
+    {
+      "venue": "ICLR 2027",
+      "html": "<a href=\"https://arxiv.org/abs/2605.17488\">Omni-Customizer</a> is accepted to ICLR 2027!",
+      "date_basis": "Acceptance month not provided; venue year only",
+      "source": "User correction in conversation",
+      "year": "2027"
+    },
+    {
+      "date": "2026-09",
+      "html": "Our papers <a href=\"https://arxiv.org/abs/2608.16745\">VicEdit</a>, <a href=\"https://neurips.cc/virtual/2026/poster/151441\">ControlSVG</a> are accepted to NeurIPS 2026!",
+      "date_basis": "Official conference notification month",
+      "date_source": "https://neurips.cc/Conferences/2026/Dates"
+    },
+    {
+      "date": "2026-06",
+      "html": "Our papers <a href=\"https://arxiv.org/abs/2607.11836\">Cycle-World</a>, <a href=\"https://arxiv.org/abs/2606.30599\">Goku</a>, <a href=\"https://arxiv.org/abs/2602.01538\">Making Avatars Interact</a> are accepted to ECCV 2026!",
+      "date_basis": "Official conference notification month",
+      "date_source": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    {
+      "date": "2026-04",
+      "html": "Our paper <a href=\"https://arxiv.org/abs/2512.13492\">T3-Video</a> is accepted to ICML 2026!",
+      "date_basis": "Official conference notification month",
+      "date_source": "https://icml.cc/Conferences/2026/Dates"
+    },
+    {
+      "date": "2026-02",
+      "html": "Our papers <a href=\"https://arxiv.org/abs/2511.21579\">Harmony</a>, <a href=\"https://arxiv.org/abs/2512.13465\">PoseAnything</a>, <a href=\"https://arxiv.org/abs/2511.03334\">UniAVGen</a> are accepted to CVPR 2026!",
+      "date_basis": "Official conference notification month",
+      "date_source": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    {
+      "date": "2026-01",
+      "html": "Our paper <a href=\"https://arxiv.org/abs/2510.11647\">IVEBench</a> is accepted to ICLR 2026!",
+      "date_basis": "Official conference notification month",
+      "date_source": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    {
+      "venue": "IJCV 2026",
+      "html": "<a href=\"https://arxiv.org/abs/2606.09639\">CineDance</a>, <a href=\"https://rosinpl.github.io/resources/papers/SuperSVG%2B%2B-IJCV-postprint.pdf\">SuperSVG++</a> are accepted to IJCV.",
+      "date_basis": "Acceptance months not provided; venue year only",
+      "source": "User-provided CV",
+      "year": "2026"
+    },
+    {
+      "venue": "TCSVT 2026",
+      "html": "<a href=\"https://arxiv.org/abs/2610.13301\">PAGE</a> is accepted to TCSVT.",
+      "date_basis": "Acceptance month not provided; venue year only",
+      "source": "User-provided CV",
+      "year": "2026"
+    },
+    {
+      "date": "2025-11-08",
+      "html": "Our paper <a href=\"https://arxiv.org/abs/2510.18775\">UltraGen</a> is accepted by AAAI 2026!"
+    },
+    {
+      "date": "2025-09-30",
+      "html": "Our paper <a href=\"https://ieeexplore.ieee.org/document/11193849\">AttnPainter</a> is accepted by TVCG 2025!"
+    },
+    {
+      "date": "2025-09-18",
+      "html": "Our papers <a href=\"https://arxiv.org/abs/2506.07848\">PolyVivid</a>, <a href=\"https://arxiv.org/abs/2506.13691\">UltraVideo</a> are accepted by NeurIPS 2025!"
+    },
+    {
+      "date": "2025-07-26",
+      "html": "Our paper <a href=\"https://ieeexplore.ieee.org/document/11119331\">EmoV2</a> is accepted by TPAMI 2025!"
+    },
+    {
+      "date": "2025-02-27",
+      "html": "Our papers <a href=\"https://arxiv.org/abs/2501.00880\">IAR</a>, ATA, <a href=\"https://arxiv.org/abs/2408.13509\">DualAnoDiff</a> are accepted by CVPR 2025!"
+    },
+    {
+      "date": "2025-01-22",
+      "html": "Our paper <a href=\"https://arxiv.org/abs/2409.06633\">SaRA: High-Efficient Diffusion Model Fine-tuning with Progressive Sparse Low-Rank Adaptation</a> is accepted by ICLR 2025!"
+    },
+    {
+      "date": "2024-07-24",
+      "html": "Our paper <a href=\"https://ieeexplore.ieee.org/document/10607942\">FEditNet++: Few-Shot Editing of Latent Semantics in GAN Spaces with Correlated Attribute Disentanglement</a> is accepted by TPAMI 2024!"
+    },
+    {
+      "date": "2024-07-16",
+      "html": "Three papers are accepted by ACM Multimedia 2024!"
+    },
+    {
+      "date": "2024-02-27",
+      "html": "Our paper <a href=\"https://openaccess.thecvf.com/content/CVPR2024/papers/Hu_SuperSVG_Superpixel-based_Scalable_Vector_Graphics_Synthesis_CVPR_2024_paper.pdf\">SuperSVG: Superpixel-based Scalable Vector Graphics Synthesis </a> is accepted by CVPR 2024!"
+    },
+    {
+      "date": "2023-12-12",
+      "html": "Our paper <a href = \"https://arxiv.org/abs/2311.05276\">SAMVG: A Multi-stage Image Vectorization Model with the Segment-Anything Model</a> is accepted by ICASSP 2024!"
+    },
+    {
+      "date": "2023-12-09",
+      "html": "Our paper <a href = \"https://arxiv.org/abs/2312.05767\">AnomalyDiffusion: Few-Shot Anomaly Image Generation with Diffusion Model</a> is accepted by AAAI 2024!"
+    },
+    {
+      "date": "2023-12-05",
+      "html": "我们的论文 <a href=\" https://www.sciengine.com/SSI/doi/10.1360/SSI-2023-0194;JSESSIONID=aa676776-2624-49b2-b95a-a02bfef3a2b1\">《基于薄板样条插值的弯曲笔触神经绘画与风格化方法》</a> 被中国科学：信息科学接收! Our paper Curve-Stroke-Based Neural Painting and Stylization with Thin Plate Spline Interpolation is accepted by SCIENTIA SINICA Informationis!"
+    },
+    {
+      "date": "2023-07-26",
+      "html": "Our paper <a href=\"https://dl.acm.org/doi/abs/10.1145/3581783.3611766\">Stroke-based Neural Painting and Stylization with Dynamically Predicted Painting Region</a> is accepted by ACM MM 2023!"
+    },
+    {
+      "date": "2023-07-14",
+      "html": "Our paper <a href=\"https://openaccess.thecvf.com/content/ICCV2023/html/Hu_Phasic_Content_Fusing_Diffusion_Model_with_Directional_Distribution_Consistency_for_ICCV_2023_paper.html\">Phasic Content Fusing Diffusion Model with Directional Distribution Consistency for Few-Shot Model Adaption</a> is accepted by ICCV 2023!"
+    }
+  ],
+  "honors": [
+    "National Natural Science Foundation of China for Young Ph.D. students (国家自然科学基金青年学生基础研究项目(博士生)), 2025",
+    "National Scholarship for Graduate students, 2025",
+    "Inaugural Hunyuan Scholar (首届混元学者), 2024",
+    "Zhiyuan Outstanding Student Scholarship of Shanghai Jiao Tong University, 2022",
+    "Zhiyuan Honors Bachelor's Degree of Shanghai Jiao Tong University, 2022",
+    "Outstanding Graduate of Shanghai Jiao Tong University, 2022",
+    "Zhiyuan Honors Scholarship of Shanghai Jiao Tong University, 2018-2021"
+  ],
+  "experience": [
+    {
+      "organization": "ByteDance Seed · Seedance",
+      "role": "Research Scientist",
+      "start": "2026-12",
+      "end": "Present",
+      "description": "Working on video generation and multimodal generative models in the Seedance team."
+    },
+    {
+      "organization": "ByteDance Seed · Seedance",
+      "role": "Research Intern",
+      "start": "2026-04",
+      "end": "2026-11",
+      "description": "Research internship with the Seedance team."
+    },
+    {
+      "organization": "Anuttacon",
+      "role": "Research Intern",
+      "start": "2026-01",
+      "end": "2026-04",
+      "description": "Researched diffusion-based joint audio-video generation for multimodal foundation models."
+    },
+    {
+      "organization": "Tencent Hunyuan",
+      "role": "Research Intern · Qingyun Plan S",
+      "start": "2024-12",
+      "end": "2025-12",
+      "description": "Worked on multimodal subject-consistent video generation with HunyuanCustom and contributed to speech-driven avatar generation with HunyuanVideo-Avatar."
+    }
+  ]
+}

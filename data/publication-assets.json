@@ -1,0 +1,98 @@
+{
+  "cinedance": {
+    "url": "https://arxiv.org/html/2606.09639v2/teaser13.png",
+    "width": 628,
+    "height": 420
+  },
+  "cycle-world": {
+    "url": "https://arxiv.org/html/2607.11836v1/teaser3.png",
+    "width": 640,
+    "height": 279
+  },
+  "vicedit": {
+    "url": "https://arxiv.org/html/2608.16745v2/teaser.png",
+    "width": 640,
+    "height": 411
+  },
+  "omni-customizer": {
+    "url": "https://arxiv.org/html/2605.17488v1/teaser.png",
+    "width": 640,
+    "height": 339
+  },
+  "page": {
+    "url": "https://arxiv.org/html/2610.13301v1/figs/teaser.png",
+    "width": 640,
+    "height": 335
+  },
+  "t3-video": {
+    "url": "https://arxiv.org/html/2512.13492v2/teaser.png",
+    "width": 640,
+    "height": 182
+  },
+  "ivebench": {
+    "url": "https://arxiv.org/html/2510.11647v2/teaser2.png",
+    "width": 640,
+    "height": 220
+  },
+  "uniavgen": {
+    "url": "https://arxiv.org/html/2511.03334v2/teaser4.png",
+    "width": 640,
+    "height": 243
+  },
+  "goku": {
+    "url": "https://arxiv.org/html/2606.30599v2/Teaser1.png",
+    "width": 531,
+    "height": 420
+  },
+  "interactavatar": {
+    "url": "https://arxiv.org/html/2602.01538v1/pipline7.png",
+    "width": 640,
+    "height": 221
+  },
+  "ultravideo": {
+    "url": "https://arxiv.org/html/2506.13691v1/teaser.png",
+    "width": 640,
+    "height": 401
+  },
+  "attentionpainter": {
+    "url": "https://arxiv.org/html/2410.16418v2/attnpainter_motivation_new_new.png",
+    "width": 429,
+    "height": 420
+  },
+  "dualanodiff": {
+    "url": "https://arxiv.org/html/2408.13509v3/fig1.png",
+    "width": 373,
+    "height": 420
+  },
+  "ata": {
+    "url": "https://arxiv.org/html/2504.01603v1/Motivation_new.png",
+    "width": 640,
+    "height": 392
+  },
+  "metaworld": {
+    "url": "https://arxiv.org/html/2606.02753v1/teaser2.png",
+    "width": 640,
+    "height": 302
+  },
+  "supersvg-plus": {
+    "url": "https://rosinpl.github.io/resources/papers/SuperSVG%2B%2B-IJCV-postprint.pdf",
+    "figure": "Figure 1, page 2"
+  },
+  "evolution-video": {
+    "url": "https://arxiv.org/html/2604.06339v1/basic_methods-v2.png"
+  },
+  "iar2": {
+    "url": "https://arxiv.org/html/2510.06928v2/figures/performance_comparison.png"
+  },
+  "instancev": {
+    "url": "https://arxiv.org/html/2511.23146v1/fig0.png"
+  },
+  "omniv2v": {
+    "url": "https://arxiv.org/html/2506.01801v1/Teaser.png"
+  },
+  "coworld": {
+    "url": "https://arxiv.org/html/2612.11927v1/main_overview_joint.png",
+    "width": 640,
+    "height": 338
+  }
+}
